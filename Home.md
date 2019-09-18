@@ -1,6 +1,6 @@
 Welcome to the wiki for this project. Below, you'll find links to the development story for each milestone, updated as time goes by. The story pages, in turn, will link to relevant documents and pages within the repository to encapsulate the development process.
 
-* Week 1: Movement
+* [[Week 1: Movement|Week 1: Movement]]
 * Week 2: Dialogue
 * Week 3: Puzzles
 * Week 4: Alpha
