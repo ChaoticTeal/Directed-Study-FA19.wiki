@@ -2,7 +2,8 @@ Welcome to the wiki for this project. Below, you'll find links to the developmen
 
 * [[Week 1: Movement|Week 1: Movement]]
 * [[Week 2: Dialogue|Week 2: Dialogue]]
-* Week 3: Puzzles
+* [[Week 3: Puzzles|Week 3: Puzzles]]
+  * [[Week 3: Unused Puzzle Concepts|Week 3: Unused Puzzle Concepts]]
 * Week 4: Alpha
 * Week 5: Story
 * Week 6: World
