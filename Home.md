@@ -5,10 +5,10 @@ Welcome to the wiki for this project. Below, you'll find links to the developmen
 * [[Week 3: Puzzles|Week 3: Puzzles]]
   * [[Week 3: Unused Puzzle Concepts|Week 3: Unused Puzzle Concepts]]
 * Week 4: Alpha
-* Week 5: Story
-* Week 6: World
+* Week 5: UI
+* Week 6: Story
 * Week 7: Quests
-* Week 8: UI
+* Week 8: World
 * Week 9: Beta
 * Week 10: Content Completion
 * Week 11: Playtesting 1
