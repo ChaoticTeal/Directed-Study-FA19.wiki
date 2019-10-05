@@ -4,7 +4,8 @@ Welcome to the wiki for this project. Below, you'll find links to the developmen
 * [[Week 2: Dialogue|Week 2: Dialogue]]
 * [[Week 3: Puzzles|Week 3: Puzzles]]
   * [[Week 3: Unused Puzzle Concepts|Week 3: Unused Puzzle Concepts]]
-* Week 4: Alpha
+* [[Week 4: Alpha|Week 4: Alpha]]
+  * [[Week 4: Gameplay Layout|Week 4: Gameplay Layout]]
 * Week 5: UI
 * Week 6: Story
 * Week 7: Quests
