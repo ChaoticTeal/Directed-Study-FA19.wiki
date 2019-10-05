@@ -1,0 +1,1 @@
+![Gameplay Layout](http://www.joshuawhittom.com/wp-content/uploads/2019/10/directedstudyalphagameplaylayout.png)
