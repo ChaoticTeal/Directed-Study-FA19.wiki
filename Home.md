@@ -8,6 +8,9 @@ Welcome to the wiki for this project. Below, you'll find links to the developmen
   * [[Week 4: Gameplay Layout|Week 4: Gameplay Layout]]
 * [[Week 5: UI|Week 5: UI]]
 * Week 6: Story
+  * [[Week 6: Story Outline|Week 6: Story Outline]]
+  * [[Week 6: Critical Path Outline|Week 6: Critical Path Outline]]
+  * [[Week 6: Sidequest Outline|Week 6: Sidequest Outline]]
 * Week 7: Quests
 * Week 8: World
 * Week 9: Beta
