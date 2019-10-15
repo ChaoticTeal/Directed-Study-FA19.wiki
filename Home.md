@@ -1,4 +1,4 @@
-Welcome to the wiki for this project. Below, you'll find links to the development story for each milestone, updated as time goes by. The story pages, in turn, will link to relevant documents and pages within the repository to encapsulate the development process.
+Welcome to the wiki for _Gratia_. Below, you'll find links to the development story and any additional documents for each milestone, updated as time goes by. The story pages, in turn, will link to pages within the repository to encapsulate the development process.
 
 * [[Week 1: Movement|Week 1: Movement]]
 * [[Week 2: Dialogue|Week 2: Dialogue]]
@@ -7,7 +7,7 @@ Welcome to the wiki for this project. Below, you'll find links to the developmen
 * [[Week 4: Alpha|Week 4: Alpha]]
   * [[Week 4: Gameplay Layout|Week 4: Gameplay Layout]]
 * [[Week 5: UI|Week 5: UI]]
-* Week 6: Story
+* [[Week 6: Story|Week 6: Story]]
   * [[Week 6: Characters|Week 6: Characters]]
   * [[Week 6: Story Outline|Week 6: Story Outline]]
   * [[Week 6: Critical Path Outline|Week 6: Critical Path Outline]]
