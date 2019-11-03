@@ -13,7 +13,7 @@ Welcome to the wiki for _Gratia_. Below, you'll find links to the development st
   * [[Week 6: Critical Path Outline|Week 6: Critical Path Outline]]
   * [[Week 6: Sidequest Outline|Week 6: Sidequest Outline]]
 * [[Week 7: Quests|Week 7: Quests]]
-* Week 8: World
+* [[Week 8: Quests|Week 8: Quests]]
 * Week 9: Beta
 * Week 10: Content Completion
 * Week 11: Playtesting 1
