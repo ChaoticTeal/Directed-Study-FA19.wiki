@@ -15,7 +15,7 @@ Welcome to the wiki for _Gratia_. Below, you'll find links to the development st
 * [[Week 7: Quests|Week 7: Quests]]
 * [[Week 8: Quests|Week 8: Quests]]
 * [[Week 9: Beta|Week 9: Beta]]
-* Week 10: Content Completion
+* [[Week 10: Content Completion|Week 10: Content Completion]]
 * Week 11: Playtesting 1
 * Week 12: Polish 1
 * Week 13: Playtesting 2
