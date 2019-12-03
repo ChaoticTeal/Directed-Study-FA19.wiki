@@ -11,6 +11,6 @@ My final task for the week was adding a visual effect in the cave to reduce visi
 
 ![Vignette](http://www.joshuawhittom.com/wp-content/uploads/2019/12/Cave-Vignette.png)
 
-With all of that taken care of, I made the week's (pull request)[] and met with my instructor. Due to the Thanksgiving holiday, the video wouldn't be ready for a while, but the work was merged and ready for more playtesting.
+With all of that taken care of, I made the week's [pull request](https://github.com/PurpleNinjaLink/Directed-Study-FA19/pull/91) and met with my instructor. Due to the Thanksgiving holiday, the video wouldn't be ready for a while, but the work was merged and ready for more playtesting.
 
 [![Demo](http://img.youtube.com/vi/e-imj8HBlUM/0.jpg)](https://www.youtube.com/watch?v=e-imj8HBlUM&list=PLI2WfmaGGL0rv_MVuAtjTDfONqO6jvUYc&index=17 "Demo (YouTube)")
