@@ -27,7 +27,8 @@ Welcome to the wiki for _Gratia_. Below, you'll find links to the development st
 * [[Week 10: Content Completion|Week 10: Content Completion]]
   * [Week 10: Work Sessions](https://docs.google.com/document/d/1QzvoEguLQ4dVV3Z2AGqG039sv1E8wGWlOyrXyeU_-wY/edit?usp=sharing)
 * [[Week 11: Playtesting (Round 1)|Week 11: Playtesting (Round 1)]]
-* Week 12: Polish 1
+* [[Week 12: Polish (Round 1)|Week 12: Polish (Round 1)]]
+  * [Week 12: Work Sessions](https://docs.google.com/document/d/1m1FdfzEuAdSIDcobVOzqk4Up8v52SxNB1P82MgeFr9U/edit?usp=sharing)
 * Week 13: Playtesting 2
 * Week 14: Polish 2/Publishing
 * Week 15: Review
