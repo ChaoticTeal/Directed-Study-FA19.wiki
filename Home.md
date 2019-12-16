@@ -1,4 +1,4 @@
-Welcome to the wiki for _Gratia_, a narrative RPG available on [itch.io](https://purpleninjalink.itch.io/gratia)! Below, you'll find links to the development story and any additional documents for each milestone, updated as time goes by. The story pages, in turn, will link to pages within the repository to encapsulate the development process.
+Welcome to the wiki for _Gratia_, a narrative RPG available on [itch.io](https://purpleninjalink.itch.io/gratia)! Below, you'll find links to the development story and any additional documents for each milestone, updated as time goes by. The story pages, in turn, will link to pages within the repository to encapsulate the development process. A playlist of all the video development logs is available on [YouTube](https://www.youtube.com/playlist?list=PLI2WfmaGGL0rv_MVuAtjTDfONqO6jvUYc).
 
 * [[Week 1: Movement|Week 1: Movement]]
   * [Week 1: Project Board](https://github.com/PurpleNinjaLink/Directed-Study-FA19/projects/1)
