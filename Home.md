@@ -44,4 +44,4 @@ Welcome to the wiki for _Gratia_, a narrative RPG available on [itch.io](https:/
 * [[Week 14: Polish (Round 2) & Publishing|Week 14: Polish (Round 2)]]
   * [Week 14: Project Board](https://github.com/PurpleNinjaLink/Directed-Study-FA19/projects/12)
   * [Week 14: Work Sessions](https://docs.google.com/document/d/1lOVgX8AiQaXoH4t9uZCqlMzk43mJzTjM4dURTaNDEoo/edit?usp=sharing)
-* Week 15: Review
+* [[Week 15: Review|Week 15: Review]]
